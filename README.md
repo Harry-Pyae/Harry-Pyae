@@ -88,9 +88,9 @@ I appreciate thoughtful design, meaningful stories, and the small details that m
 
 I'm interested in software development opportunities, meaningful engineering challenges, and connecting with people who enjoy building useful things.
 
-- **LinkedIn:** [Your LinkedIn URL]
-- **Portfolio:** [Your Portfolio URL]
-- **Email:** [Your Professional Email]
+- **LinkedIn:** www.linkedin.com/in/lighto67
+- **Portfolio:** https://harry-portfolio-tau.vercel.app
+- **Email:** pyae.sone.htut.99@gmail.com
 
 ---
 
