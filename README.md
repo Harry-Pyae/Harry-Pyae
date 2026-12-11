@@ -1,96 +1,101 @@
+<a href="https://harry-portfolio-tau.vercel.app">
+  <img src="assets/banner.svg" alt="Pyae Sone Htut, IT student and junior full-stack developer: a crown of light branches, one per group of projects, turning slowly" width="100%">
+</a>
+
 # Hey, I'm Harry 👋
 
 **IT Student · Junior Full-Stack Developer**
 
 I build web applications from the ground up, with a focus on clean interfaces, practical functionality, and maintainable code.
 
-My core stack is **Vue.js, JavaScript, Laravel, PHP, and MySQL**. I've worked on personal full-stack applications, hackathon prototypes, and earlier projects that helped me develop my foundations in web development.
+My core stack is **Vue.js, JavaScript, Laravel, PHP, and MySQL**. I've worked on personal full-stack applications, hackathon prototypes, offline desktop tools, and earlier projects that helped me develop my foundations in web development.
 
 I'm especially interested in understanding how things work beneath the interface, solving practical engineering problems, and turning ideas into usable software.
 
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🌳 My Portfolio Is a Tree
+
+**[harry-portfolio-tau.vercel.app](https://harry-portfolio-tau.vercel.app)** is one tree of light, drawn in WebGL from the top of the page to its roots:
+
+- **The crown:** each group of projects grows as its own branch, forking from limb to boughs to twigs, with leaves and a gold bud for every project. Drag the tree, use the turn buttons, or pick a branch by name to turn it.
+- **Travel through the tree:** opening a project flies you along the trunk's fibres to its branch; moving between projects glides along a branch or climbs the trunk.
+- **Grown, not loaded:** the crown grows in on first view, limb first and leaves last, with sap running out along the branches.
+- **Calm by default:** one Motion switch stills everything, and reduced-motion settings are respected.
+
+The banner above is that crown, projected frame by frame into an animated SVG by [`scripts/banner.mjs`](scripts/banner.mjs).
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 📌 Pinned Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://harry-portfolio-tau.vercel.app/#/project/ignis"><img src="assets/projects/ignis.jpg" alt="IGNIS screenshot" width="100%"></a>
+
+**IGNIS** · NASA Space Apps Challenge 2026
+
+Matches a spacecraft fire scenario to verified NASA microgravity experiments, and refuses to guess. Built with team AstroFlare.
+
+`React` `TypeScript` `Supabase` `Vercel Functions`
+
+[Live demo](https://ignis-nasa-2026.vercel.app) · [Repository](https://github.com/Harry-Pyae/IGNIS-NASA-2026) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/ignis)
+</td>
+<td width="50%" valign="top">
+<a href="https://harry-portfolio-tau.vercel.app/#/project/bloodcare"><img src="assets/projects/bloodcare.jpg" alt="BloodCare screenshot" width="100%"></a>
+
+**BloodCare** · Blood Donation Management System
+
+Blood donation cards, stock and hospital requests, traceable end to end by QR, with coordination across every role involved.
+
+`Vue 3` `Laravel 13` `MySQL` `Docker`
+
+[Repository](https://github.com/Harry-Pyae/blood-donation-card-system) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/bloodcare)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://harry-portfolio-tau.vercel.app/#/project/summarease"><img src="assets/projects/summarease.jpg" alt="SummarEase screenshot" width="100%"></a>
+
+**SummarEase** · Release candidate
+
+Summarizes documents, pasted text and photos offline, at the level of detail you choose, with every line linked to its source. Reading, summaries, an optional AI brief from a local model, export and a tested Windows installer all work. Part of the ClariFile suite.
+
+`Python` `PySide6` `PyMuPDF` `ONNX Runtime`
+
+[Repository](https://github.com/ClariFile/SummarEase) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/summarease)
+</td>
+<td width="50%" valign="top">
+<a href="https://harry-portfolio-tau.vercel.app/#/project/chatledger"><img src="assets/projects/chatledger.jpg" alt="Chat to Ledger screenshot" width="100%"></a>
+
+**Chat to Ledger** · Hackathon, 2026
+
+Turns messy Burmese and English sales chats from Messenger and Viber into a clean order book. Built in about three hours.
+
+`React 19` `Supabase` `Netlify Functions`
+
+[Live demo](https://chat-ledger.netlify.app) · [Repository](https://github.com/Harry-Pyae/chat-ledger) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/chatledger)
+</td>
+</tr>
+</table>
+
+**More on the tree:** InternshipJP, ClassiFile (the other half of ClariFile, in development), Coastline (a browser driving game in WebGL you can [drive on my portfolio](https://harry-portfolio-tau.vercel.app/#/project/coastline)), RetainIQ, ClickWise AI Tools Hub, AstroCare AI, FlavourWave, and the earlier work where it all began.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## 🛠️ Core Technologies
 
-**Frontend**
-- Vue.js
-- JavaScript
-- HTML5 & CSS3
-- Axios
+**Frontend:** Vue.js · JavaScript · HTML5 & CSS3 · Axios
 
-**Backend & Environment**
-- Laravel
-- PHP
-- MySQL
-- XAMPP
+**Backend & Environment:** Laravel · PHP · MySQL · XAMPP
 
-**Tools & Broader Ecosystem**
-- React, Next.js
-- Tailwind CSS, Bootstrap
-- PostgreSQL, Docker
-- Python, Java
-
-## 🚀 Featured Projects
-
-### Personal Projects
-
-**BloodCare (Blood Donation Management System)** · [Repository](https://github.com/Harry-Pyae/blood-donation-card-system)
-
-A substantial application focused on blood donation workflows, allocation, traceability, and coordination across different roles: donation cards, stock and hospital requests, traceable end to end by QR.
-
-**InternshipJP** · [Repository](https://github.com/Harry-Pyae/InternshipJP)
-
-An internship-related platform exploring student, employer, and administrative workflows, with matching on verified skills and certificate verification, in English and Myanmar.
-
-### Current Development
-
-**ClariFile: SummarEase + ClassiFile**
-
-A suite of two offline Windows desktop tools for organizing and summarizing documents. Each works on its own; both are being developed toward a coordinated workflow.
-
-- **SummarEase**, the furthest along · [Repository](https://github.com/ClariFile/SummarEase): summarizes documents, pasted text and photos offline, at the level of detail you choose, with every line linked to its source. Reading, summaries, an optional AI brief from a local model, export and a tested Windows installer all work.
-- **ClassiFile**: sorts documents by their content. It files a copy when it is sure, asks when it is not, learns from the answers, and never changes the originals.
-
-### Beyond the Web
-
-**Coastline** · [Drive it on my portfolio](https://harry-portfolio-tau.vercel.app/#/project/coastline)
-
-A browser driving game in plain JavaScript on WebGL, with no game engine: one road from a pine ridge to a harbour town, with traffic that sees. Still in development; the latest update added a harbour quay whose basin reflects the boats and the strings of lights.
-
-**RetainIQ**
-
-My final assignment for GCI World 2026: a churn model turned into a budget decision, contacting a customer only when saving them pays.
-
-### Hackathon Projects
-
-**IGNIS** · [Live demo](https://ignis-nasa-2026.vercel.app) · [Repository](https://github.com/Harry-Pyae/IGNIS-NASA-2026)
-
-Built for the NASA Space Apps Challenge 2026 with team AstroFlare: it matches a spacecraft fire scenario to verified NASA microgravity experiments, and refuses to guess.
-
-**FlavourWave**
-
-A hackathon commerce project combining a modern web interface with backend services and payment-related functionality.
-
-**ClickWise AI Tools Hub** · [Live demo](https://ai-detection-project-nine.vercel.app)
-
-An experimental AI-detection hackathon prototype for text, images and audio, featuring analysis interfaces and visualizations.
-
-**AstroCare AI** · [Live demo](https://astro-care-ai.vercel.app)
-
-A space-health monitoring prototype exploring astronaut health information, interactive dashboards, and demonstration scenarios.
-
-**Chat to Ledger** · [Live demo](https://chat-ledger.netlify.app)
-
-A tool designed to turn Burmese and English sales conversations into structured order information.
-
-### Earlier Projects
-
-My earlier projects, including **MyMedia, Pizza Order, CineMagicHub, and FHCP**, represent my early experiments with web layouts, styling, application workflows, and building interfaces from scratch.
-
-Explore my repositories for implementation details, available screenshots, and project documentation.
+**Tools & Broader Ecosystem:** React, Next.js · Tailwind CSS, Bootstrap · PostgreSQL, Docker · Python, Java · WebGL
 
 ## 🌱 Currently Exploring
 
 - Python and desktop application development
-- Real-time 3D in the browser with WebGL
+- Real-time 3D and motion in the browser with WebGL
 - React and Next.js
 - PostgreSQL and relational data modeling
 - UI/UX design, accessibility, and animation
@@ -110,6 +115,6 @@ I'm interested in software development opportunities, meaningful engineering cha
 - **Portfolio:** https://harry-portfolio-tau.vercel.app
 - **Email:** pyae.sone.htut.99@gmail.com
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 *Building, learning, refining, and exploring one project at a time.*
