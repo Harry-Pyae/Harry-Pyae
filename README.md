@@ -32,7 +32,7 @@ The banner above is that crown, projected frame by frame into an animated SVG by
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://harry-portfolio-tau.vercel.app/#/project/ignis"><img src="assets/projects/ignis.jpg" alt="IGNIS screenshot" width="100%"></a>
+<a href="https://harry-portfolio-tau.vercel.app/project/ignis"><img src="assets/projects/ignis.jpg" alt="IGNIS screenshot" width="100%"></a>
 
 **IGNIS** · NASA Space Apps Challenge 2026
 
@@ -40,10 +40,10 @@ Matches a spacecraft fire scenario to verified NASA microgravity experiments, an
 
 `React` `TypeScript` `Supabase` `Vercel Functions`
 
-[Live demo](https://ignis-nasa-2026.vercel.app) · [Repository](https://github.com/Harry-Pyae/IGNIS-NASA-2026) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/ignis)
+[Live demo](https://ignis-nasa-2026.vercel.app) · [Repository](https://github.com/Harry-Pyae/IGNIS-NASA-2026) · [Case study](https://harry-portfolio-tau.vercel.app/project/ignis)
 </td>
 <td width="50%" valign="top">
-<a href="https://harry-portfolio-tau.vercel.app/#/project/bloodcare"><img src="assets/projects/bloodcare.jpg" alt="BloodCare screenshot" width="100%"></a>
+<a href="https://harry-portfolio-tau.vercel.app/project/bloodcare"><img src="assets/projects/bloodcare.jpg" alt="BloodCare screenshot" width="100%"></a>
 
 **BloodCare** · Blood Donation Management System
 
@@ -51,12 +51,12 @@ Blood donation cards, stock and hospital requests, traceable end to end by QR, w
 
 `Vue 3` `Laravel 13` `MySQL` `Docker`
 
-[Repository](https://github.com/Harry-Pyae/blood-donation-card-system) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/bloodcare)
+[Repository](https://github.com/Harry-Pyae/blood-donation-card-system) · [Case study](https://harry-portfolio-tau.vercel.app/project/bloodcare)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://harry-portfolio-tau.vercel.app/#/project/summarease"><img src="assets/projects/summarease.jpg" alt="SummarEase screenshot" width="100%"></a>
+<a href="https://harry-portfolio-tau.vercel.app/project/summarease"><img src="assets/projects/summarease.jpg" alt="SummarEase screenshot" width="100%"></a>
 
 **SummarEase** · Release candidate
 
@@ -64,10 +64,10 @@ Summarizes documents, pasted text and photos offline, at the level of detail you
 
 `Python` `PySide6` `PyMuPDF` `ONNX Runtime`
 
-[Repository](https://github.com/ClariFile/SummarEase) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/summarease)
+[Repository](https://github.com/ClariFile/SummarEase) · [Case study](https://harry-portfolio-tau.vercel.app/project/summarease)
 </td>
 <td width="50%" valign="top">
-<a href="https://harry-portfolio-tau.vercel.app/#/project/chatledger"><img src="assets/projects/chatledger.jpg" alt="Chat to Ledger screenshot" width="100%"></a>
+<a href="https://harry-portfolio-tau.vercel.app/project/chatledger"><img src="assets/projects/chatledger.jpg" alt="Chat to Ledger screenshot" width="100%"></a>
 
 **Chat to Ledger** · Hackathon, 2026
 
@@ -75,12 +75,12 @@ Turns messy Burmese and English sales chats from Messenger and Viber into a clea
 
 `React 19` `Supabase` `Netlify Functions`
 
-[Live demo](https://chat-ledger.netlify.app) · [Repository](https://github.com/Harry-Pyae/chat-ledger) · [Case study](https://harry-portfolio-tau.vercel.app/#/project/chatledger)
+[Live demo](https://chat-ledger.netlify.app) · [Repository](https://github.com/Harry-Pyae/chat-ledger) · [Case study](https://harry-portfolio-tau.vercel.app/project/chatledger)
 </td>
 </tr>
 </table>
 
-**More on the tree:** InternshipJP, ClassiFile (the other half of ClariFile, in development), Coastline (a browser driving game in WebGL, with an island to explore on foot, from a summit lookout to a shopping arcade and a night fair, that you can [drive on my portfolio](https://harry-portfolio-tau.vercel.app/#/project/coastline)), RetainIQ, ClickWise AI Tools Hub, AstroCare AI, FlavourWave, and the earlier work where it all began.
+**More on the tree:** InternshipJP, ClassiFile (the other half of ClariFile, in development), Coastline (a browser driving game in WebGL, with an island to explore on foot, from a summit lookout to a shopping arcade and a night fair, that you can [drive on my portfolio](https://harry-portfolio-tau.vercel.app/project/coastline)), RetainIQ, ClickWise AI Tools Hub, AstroCare AI, FlavourWave, and the earlier work where it all began.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
