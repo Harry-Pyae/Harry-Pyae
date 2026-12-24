@@ -14,7 +14,7 @@ const TILT = Math.asin(0.42) // seen a little from above, as on the site
 const FOCAL = 1100
 const FRAMES = 40
 const TURN = 44 // seconds for one full turn
-const GROUPS = [2, 5, 2, 2] // projects on each branch (Recent, Hackathon, Beyond the web, Earlier work)
+const GROUPS = [3, 5, 2, 2] // projects on each branch (Recent, Hackathon, Beyond the web, Earlier work)
 const TAU = Math.PI * 2
 
 // ---------- growing the branches (crown units: R = 1) ----------

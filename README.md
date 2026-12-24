@@ -67,20 +67,20 @@ Summarizes documents, pasted text and photos offline, at the level of detail you
 [Repository](https://github.com/ClariFile/SummarEase) · [Case study](https://harry-portfolio-tau.vercel.app/project/summarease)
 </td>
 <td width="50%" valign="top">
-<a href="https://harry-portfolio-tau.vercel.app/project/chatledger"><img src="assets/projects/chatledger.jpg" alt="Chat to Ledger screenshot" width="100%"></a>
+<a href="https://harry-portfolio-tau.vercel.app/project/gildeddelve"><img src="assets/projects/gildeddelve.jpg" alt="The Gilded Delve screenshot" width="100%"></a>
 
-**Chat to Ledger** · Hackathon, 2026
+**The Gilded Delve** · Strategy card game, 2026
 
-Turns messy Burmese and English sales chats from Messenger and Viber into a clean order book. Built in about three hours.
+A gem-mining strategy game for two to four players, with bots to play against, a Guild Mode, a layout for phones held sideways, and English and Burmese throughout.
 
-`React 19` `Supabase` `Netlify Functions`
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4`
 
-[Live demo](https://chat-ledger.netlify.app) · [Repository](https://github.com/Harry-Pyae/chat-ledger) · [Case study](https://harry-portfolio-tau.vercel.app/project/chatledger)
+[Live site (asks for a password)](https://the-gilded-delve.vercel.app) · [Case study](https://harry-portfolio-tau.vercel.app/project/gildeddelve)
 </td>
 </tr>
 </table>
 
-**More on the tree:** InternshipJP, ClassiFile (the other half of ClariFile, in development), Coastline (a browser driving game in WebGL, with an island to explore on foot, from a summit lookout to a loft over the river, a shopping arcade and a night fair, that you can [drive on my portfolio](https://harry-portfolio-tau.vercel.app/project/coastline)), RetainIQ, ClickWise AI Tools Hub, AstroCare AI, FlavourWave, and the earlier work where it all began.
+**More on the tree:** InternshipJP, ClassiFile (the other half of ClariFile, in development), Coastline (a browser driving game in WebGL, with an island to explore on foot, from a summit lookout to a loft over the river, a shopping arcade and a night fair, that you can [drive on my portfolio](https://harry-portfolio-tau.vercel.app/project/coastline)), RetainIQ, ClickWise AI Tools Hub, AstroCare AI, [Chat to Ledger](https://github.com/Harry-Pyae/chat-ledger) (messy sales chats turned into a clean order book, built in about three hours), FlavourWave, and the earlier work where it all began.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
